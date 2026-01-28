@@ -1,0 +1,46 @@
+# C++ objects and libs
+*.slo
+*.lo
+*.o
+*.a
+*.la
+*.lai
+*.so
+*.so.*
+*.dll
+*.dylib
+
+# Qt-specific
+.qmake.stash
+*.pro.user
+*.pro.user.*
+*.qconfig
+*.qmodules
+*.qmove
+*.qsettings
+ui_*.h
+moc_*.cpp
+qrc_*.cpp
+Makefile*
+*build-*
+
+# Qt Creator
+.qtcreator/
+*.autosave
+
+# Win/Visual Studio
+*.ib_pdb_index
+*.idb
+*.ilk
+*.pdb
+*.sln
+*.suo
+*.vcproj
+*vmx.cxp
+*.ncb
+
+# Output directories
+debug/
+release/
+bin/
+obj/
